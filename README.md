@@ -49,3 +49,4 @@ above, is released under the [MIT license](LICENSE-CODE). Read more at the
 [3]: https://github.com/BrambleXu/pydata-notebook
 [4]: https://github.com/mbiesiad/pydata-book/tree/pl_PL
 [5]: 
+[6]:
